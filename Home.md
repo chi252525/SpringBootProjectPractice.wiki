@@ -1,6 +1,7 @@
 Welcome to the SpringBootProjectPractice wiki!
 # 練習項目
 * flyway migrate db
+* ThymeLeaf
 * Spring batch parsing api data to db
 * My batis 啟多個db
 * Cache (Redis) db
