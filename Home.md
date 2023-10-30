@@ -1,5 +1,17 @@
 Welcome to the SpringBootProjectPractice wiki!
 # 練習項目
-* Spring batch
-* My batis  啟多個db
-* Cache db
+* Spring batch parsing api data to db
+* My batis 啟多個db
+* Cache (Redis) db
+* Spring Security 做一個簡單的登入登出
+* Execption 搭配 restful api的設計 （response code）
+* 單元測試
+* Log4j 設定
+* AOP （設定起來 有簡單的log 就好）
+
+Design pattern 
+* Sigalton
+* Strategy
+* Chain Responsibility
+
+
