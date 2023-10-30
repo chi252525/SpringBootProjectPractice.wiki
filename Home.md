@@ -2,7 +2,7 @@ Welcome to the SpringBootProjectPractice wiki!
 # 練習項目
 * flyway migrate db
 * ThymeLeaf
-* Spring batch parsing api data to db
+* Spring batch parsing api https://docs-zhtw.kkbox.codes/#overview--%E9%96%8B%E5%A7%8B%E4%BD%BF%E7%94%A8 data to db
 * My batis 設定啟多個db
 * Cache (Redis) db
 * Spring Security 做一個簡單的登入登出
