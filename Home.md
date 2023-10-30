@@ -9,7 +9,7 @@ Welcome to the SpringBootProjectPractice wiki!
 * Execption 搭配 restful api的設計 （response code）
 * 單元測試
 * Log4j 設定
-* AOP （設定起來 有簡單的log 就好）
+* 連接串接RabbitMQ + AOP （設定起來 有簡單的log 就好）
 
 Design pattern 
 * Sigalton
