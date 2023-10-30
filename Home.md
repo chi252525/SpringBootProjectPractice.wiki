@@ -10,6 +10,7 @@ Welcome to the SpringBootProjectPractice wiki!
 * 單元測試
 * Log4j 設定
 * 連接串接RabbitMQ + AOP （設定起來 有簡單的log 就好）
+* 用 @ConfigurationProperties 封裝 api連結
 
 Design pattern 
 * Singalton
