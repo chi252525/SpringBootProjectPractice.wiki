@@ -3,7 +3,7 @@ Welcome to the SpringBootProjectPractice wiki!
 * flyway migrate db
 * ThymeLeaf
 * Spring batch parsing api data to db
-* My batis 啟多個db
+* My batis 設定啟多個db
 * Cache (Redis) db
 * Spring Security 做一個簡單的登入登出
 * Execption 搭配 restful api的設計 （response code）
