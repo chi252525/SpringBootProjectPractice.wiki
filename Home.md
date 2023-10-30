@@ -12,7 +12,7 @@ Welcome to the SpringBootProjectPractice wiki!
 * 連接串接RabbitMQ + AOP （設定起來 有簡單的log 就好）
 
 Design pattern 
-* Sigalton
+* Singalton
 * Strategy
 * Chain Responsibility
 
