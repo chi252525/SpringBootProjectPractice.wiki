@@ -17,4 +17,6 @@ Design pattern
 * Strategy
 * Chain Responsibility
 
+* [HttpCsrf使用](https://www.baeldung.com/spring-security-csrf)
+
 
