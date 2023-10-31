@@ -1,7 +1,6 @@
-Welcome to the SpringBootProjectPractice wiki!
 # 練習項目
-* flyway migrate db
-* ThymeLeaf
+* flyway migrate db （目前卡在版本不合）
+* ThymeLeaf [SpringBoot+mybatis+springsecurity](https://developer.aliyun.com/article/633203)
 * Spring batch parsing api https://docs-zhtw.kkbox.codes/#overview--%E9%96%8B%E5%A7%8B%E4%BD%BF%E7%94%A8 data to db
 * My batis 設定啟多個db
 * Cache (Redis) db
